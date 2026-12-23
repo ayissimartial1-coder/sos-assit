@@ -1,0 +1,15 @@
+{
+  "name": "sos-assist",
+  "private": true,
+  "packageManager": "pnpm@9.15.0",
+  "scripts": {
+    "dev:web": "pnpm --filter @sos/web-dashboard dev",
+    "dev:mobile": "pnpm --filter @sos/mobile start",
+    "build:web": "pnpm --filter @sos/web-dashboard build",
+    "typecheck": "pnpm -r typecheck"
+  },
+  "devDependencies": {
+    "supabase": "^3.5.0",
+    "typescript": "^5.7.3"
+  }
+}

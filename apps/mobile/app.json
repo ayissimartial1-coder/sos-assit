@@ -1,0 +1,21 @@
+{
+  "expo": {
+    "name": "SOS Assist",
+    "slug": "sos-assist",
+    "version": "0.1.0",
+    "scheme": "sosassist",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "ios": {
+      "supportsTablet": true,
+      "infoPlist": {
+        "NSLocationWhenInUseUsageDescription": "Location can be included with an emergency alert when you choose to allow it."
+      }
+    },
+    "android": {
+      "permissions": ["ACCESS_COARSE_LOCATION", "ACCESS_FINE_LOCATION"],
+      "package": "org.sosassist.mobile"
+    }
+  }
+}
